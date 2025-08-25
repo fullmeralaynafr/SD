@@ -3,23 +3,15 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <link rel="stylesheet" href="style.css" />
     <title>CatPhotoApp</title>
-    <style>
-      body {background-color: darkorange;
-    </style>
-    <style>
-      body {
-        font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
-          "Lucida Sans", Arial, sans-serif;
-        font-size: large;
-        color: midnightblue;
-      }
-    </style>
   </head>
   <body>
-    <main>
+    <header>
       <h1>Cats and Such!</h1>
-      <section>
+    </header>
+    <main>
+      <!-- <section>
         <h2>Cat Photos</h2>
         <p>
           Everyone loves
@@ -39,8 +31,42 @@
             src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg"
             alt="A cute orange cat lying on its back."
         /></a>
-      </section>
-      <section>
+      </section> -->
+      <!-- grid -->
+       <h2>Silly Kitties</h2>
+      <div class="container">
+        <div>
+          <p><a href="orange.html" target="_blank">Orange</a></p>
+        </div>
+        <div>
+          <p><a href="tabby.html" target="_blank">Tabby</a></p>
+        </div>
+        <div>
+          <p><a href="solid.html" target="_blank">Solid</a></p>
+        </div>
+        <div>
+          <p><a href="bicolor.html" target="_blank">Bicolor</a></p>
+        </div>
+        <div>
+          <p><a href="calico.html" target="_blank">Calico</a></p>
+        </div>
+        <div>
+          <p><a href="tortoiseshell.html" target="_blank">Tortoiseshell</a></p>
+        </div>
+        <div>
+          <p><a href="points.html" target="_blank">Points</a></p>
+        </div>
+        <div>
+          <p><a href="tuxedo.html" target="_blank">Tuxedo</a></p>
+        </div>
+        <div>
+          <p><a href="bengal.html" target="_blank">Bengal</a></p>
+        </div>
+        <div>
+          <p><a href="spooky.html " target="_blank">Spooky</a></p>
+        </div>
+      </div>
+      <!-- <section>
         <h2>Cat Things</h2>
         <h3>What do cats love:</h3>
         <ul>
@@ -56,21 +82,22 @@
           <figcaption>Cats <em>love</em> mischief.</figcaption>
         </figure>
         <h3>Top 3 things cats <strong>hate</strong></h3>
-        <ol>
+        <ul>
           <li>people</li>
           <li>dogs</li>
           <li>other cats</li>
-        </ol>
+        </ul>
         <figure>
           <img
             src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg"
             alt="Five cats looking around a field."
           />
-          <figcaption>Cats <strong>hate</strong> other cats.</figcaption>
+          <figcaption>Cats <strong>hate</strong> dogs.</figcaption>
         </figure>
-      </section>
+      </section> -->
+      <!-- form -->
       <section>
-        <h2>Cat Form</h2>
+        <h2>Tell Us About Your Cat!</h2>
         <form action="https://freecatphotoapp.com/submit-cat-photo">
           <fieldset>
             <legend>Is your cat an indoor or outdoor cat?</legend>
@@ -95,7 +122,7 @@
             >
           </fieldset>
           <fieldset>
-            <legend>What's your cat's personality?</legend>
+            <legend>What is your cat like?</legend>
             <input
               id="loving"
               type="checkbox"
@@ -106,29 +133,21 @@
             <label for="loving">Loving</label>
             <input id="lazy" type="checkbox" name="personality" value="lazy" />
             <label for="lazy">Lazy</label>
-            <input
-              id="energetic"
-              type="checkbox"
-              name="personality"
-              value="energetic"
-            />
+            <input id="energetic"
+            <input id="energetic" type="checkbox" name="personality" value="energetic" />
             <label for="energetic">Energetic</label>
-            <input
-              id="insane"
-              type="checkbox"
-              name="personality"
-              value="insane"
-            />
+            <input id="insane" type="checkbox" name="personality" value="insane" />
             <label for="insane">Insane</label>
-            <input
-              id="the cutest"
-              type="checkbox"
-              name="personality"
-              value="the cutest"
-              required
-            />
+            <input id="the cutest" type="checkbox" name="personality" value="the cutest" required />
             <label for="the cutest">The Cutest</label>
+            <input id="sassy" type="checkbox" name="personality" value="sassy" />
+            <label for="naughty">Sassy</label>
+            <input id="naught" type="checkbox" name="personality" value="naughty" />
+            <label for="naughty">Naughty</label>
           </fieldset>
+          <input type="text-box" name="about-me" id="about-me" placeholder="anything else we missed" size="100px"
+          >
+          <br>
           <input
             type="text"
             name="catphotourl"
